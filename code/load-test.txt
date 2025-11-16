@@ -1,0 +1,42 @@
+This is ApacheBench, Version 2.3 <$Revision: 1913912 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking ec2-13-215-249-226.ap-southeast-1.compute.amazonaws.com (be patient)
+
+
+Server Software:        nginx/1.24.0
+Server Hostname:        ec2-13-215-249-226.ap-southeast-1.compute.amazonaws.com
+Server Port:            80
+
+Document Path:          /
+Document Length:        19024 bytes
+
+Concurrency Level:      1000
+Time taken for tests:   49.204 seconds
+Complete requests:      10000
+Failed requests:        0
+Total transferred:      195710000 bytes
+HTML transferred:       190240000 bytes
+Requests per second:    203.23 [#/sec] (mean)
+Time per request:       2300.33 [ms] (mean)
+Time per request:       4.920 [ms] (mean, across all concurrent requests)
+Transfer rate:          3884.26 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        4   10  20.8      5    1006
+Processing:    67 2395 426.4   2355    3647
+Waiting:       13 2389 426.6   2350    3642
+Total:         75 2404 416.7   2360    3651
+
+Percentage of the requests served within a certain time (ms)
+  50%   1760
+  66%   1839
+  75%   1922
+  80%   1936
+  90%   2022
+  95%   2438
+  98%   2903
+  99%   2932
+ 100%   2951 (longest request)

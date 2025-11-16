@@ -1,0 +1,93 @@
+Card Name,Card URL,Card Description,Labels,Members,Due Date,Attachment Count,Attachment Links,Checklist Item Total Count,Checklist Item Completed Count,List Name,Start Date,Due Complete,Estimated Priority,Estimated Difficulty,Status,Team Member's Confidence about the task,Estimated Days Required,Task Allocation Method,Assignee's Mood at the meeting,Actual Days to Complete Task,Asignees Mood After Completing Task,Laksh's Quality Evaluation,Yash's Quality Evaluation,Nanditha's Quality Evaluation,Chermine's Quality Evaluation,Raphael's Quality Evaluation,Wei Hsuen's Quality Evaluation,Shi Wen's Quality Evaluation,Yash - Task Helper,Laksh Task Helper,Shi Wen Task Helper,Wei Hsuen Task Helper,Nanditha Task Helper,Raphael Task Helper,Chermine Task Helper
+Set Up administrative aspect of project,https://trello.com/c/Hme9PgNj/21-set-up-administrative-aspect-of-project,Set up all adminstrative tasks (details mentioned in sub-task checklist),Administrative (yellow),lakshchordia,2025-08-21T15:59:00.000Z,2,"https://drive.google.com/drive/folders/1tGWY_JTNemeV3VHes5JDjfgHMHZCtQub, https://docs.google.com/document/d/1_1FXYtciMRDIZFO0NocW2gtplbSlGWupbVIR16TzUvg/edit?tab=t.0",5,5,Completed,2025-08-14T00:00:00.000Z,TRUE,High,6,Approved,8,1,Actively chose,Energetic,5,Frustrated,6,7,9,8,8,7,9,,,TRUE,TRUE,,,
+Use Case Model,https://trello.com/c/8kembppL/20-use-case-model,"Generate use-cases, their description, fit into the use-case model, confirm the features with the team, verify that they align with the project proposal and objectives.","Deliverable (purple), Planning/Design (orange)",lakshchordia,2025-09-03T15:59:00.000Z,1,https://docs.google.com/document/d/1Y6qHlPh42rurblyFwufEI-FqS0e7S1dIfqX0V1cx8gE/edit?tab=t.0#heading=h.kirhqrbr9egb,3,3,Completed,2025-08-28T00:00:00.000Z,TRUE,High,6,Approved,6,3,Randomly allocated,Neutral,4,Upbeat,7,8,6,7,8,6,9,TRUE,,,,,TRUE,TRUE
+Use Case Model,https://trello.com/c/Xhl4M7qd/40-use-case-model,"**Use Cases Created by Yash**
+
+- **Use Case 3:** View Course Forum – Created by Yash, Last Updated by Raphael
+- **Use Case 4:** Create Thread in Course Forum – Created by Yash, Last Updated by Raphael
+- **Use Case 5:** Reply to Thread – Created by Yash, Last Updated by Yash
+- **Use Case 7:** Vote on Content – Created by Yash, Last Updated by Chermine
+- **Use Case 8:** Upload and Share Notes – Created by Yash, Last Updated by Yash
+- **Use Case 9:** View Professor Forum – Created by Yash, Last Updated by Chermine
+- **Use Case 10:** Create Thread in Professor Forum – Created by Yash, Last Updated by Yash
+- **Use Case 14:** Chat with Other Users – Created by Yash, Last Updated by Yash
+
+---
+
+**Summary**
+
+- Total use cases with Yash’s contribution: **8 / 20**
+- Use cases where Yash was both creator & last updater: **4** (UC 5, 8, 10, 14)
+- Use cases where Yash created but others updated: **4** (UC 3, 4, 7, 9)","Deliverable (purple), Planning/Design (orange)",yashjain91,2025-09-03T15:13:00.000Z,0,,4,4,Completed,2025-08-27T00:00:00.000Z,TRUE,Medium,4,Approved,8,3,Actively chose,,2,,7,10,7,7,9,8,6,,,,,,,
+Use Case Model,https://trello.com/c/EuIrQHEC/45-use-case-model,"'- Drafted and finalised the Use Case Diagram.
+- Vetted Use Case Description and Use Case Diagram to verify that they align with the project proposal and objectives.","Deliverable (purple), Planning/Design (orange)",raphaelliew,2025-09-03T15:59:00.000Z,0,,3,3,Completed,2025-08-28T00:00:00.000Z,TRUE,Critical,8,Approved,8,5,Volunteered,,6,,9,10,8,9,7.5,8,7,TRUE,TRUE,,,,,TRUE
+Use Case Model,https://trello.com/c/bpuB5HU3/51-use-case-model,"'- Coming up with use the use case diagram and finalising it
+- Check through use case description and modify it when necessary
+- Added in missing use case description","Deliverable (purple), Planning/Design (orange)",chermine2,2025-09-03T15:59:00.000Z,0,,0,0,Completed,2025-08-28T00:00:00.000Z,TRUE,High,6,Approved,8,3,Actively chose,,3,,8,9,6,7,8.5,7,8,TRUE,TRUE,,,,TRUE,
+Project Proposal,https://trello.com/c/488xY54u/32-project-proposal,"Identify the customer’s needs, as well as the functions and features of our web app, ensuring alignment with the use case model, technology stack, and system architecture/platform.
+
+Worked on:
+
+1. Technical Approach
+2. Needs of Customers
+3. Target Specification
+4. Technology Consideration
+5. System Architecture/Platform","Deliverable (purple), Planning/Design (orange)",shiwenng1,2025-09-03T04:23:00.000Z,1,https://docs.google.com/document/d/1eSjR1MTWHEZDfFUZOcoKKcl9bxZLwd78/edit?rtpof=true&tab=t.0,5,5,Completed,2025-08-28T00:00:00.000Z,TRUE,Critical,6,Approved,7,3,Actively chose,Upbeat,2,Upbeat,9,7,8,7,8,8,8,,,,TRUE,TRUE,,
+Project Proposal ,https://trello.com/c/QUaxr9tA/35-project-proposal,"Worked on Project Management details, including outlining the deliverables, determining the project scheduling, identifying the budget and setting up a strategy for communication and coordination with project sponsors. Worked on the conclusion paragraph for the proposal.","Deliverable (purple), Planning/Design (orange)",nkkumar,2025-09-03T15:59:00.000Z,0,,6,6,Completed,2025-08-28T00:00:00.000Z,TRUE,Critical,7,Approved,7,3,Volunteered,Upbeat,3,Upbeat,9,9,7,8,7,8,9,,,TRUE,TRUE,,,
+Project Proposal,https://trello.com/c/etDUgf7E/37-project-proposal,"To solidify our problem statement, customer needs, and objectives (quantitative). In addition, create a clear concise summary of our project.","Administrative (yellow), Planning/Design (orange)",weihsuenling,2025-09-03T14:23:00.000Z,0,,0,0,Completed,2025-08-28T00:00:00.000Z,TRUE,Critical,6,Approved,5,3,Volunteered,Calm,3,Satisfied,9,9,10,9,9,10,10,,,TRUE,,TRUE,,
+Software Quality Assurance Plan,https://trello.com/c/lHUQVvuJ/38-software-quality-assurance-plan,"Software Quality Assurance Plan:
+
+- Purpose and Scope
+- Reference Documents
+- Management
+- Documents
+- Standards, Practices, Conventions and Metrics","Deliverable (purple), Planning/Design (orange)",nkkumar,2025-09-17T15:21:00.000Z,1,https://docs.google.com/document/d/15oV0nTJE-pnQFO8dauZsDGSPhQHg8qRuTwjqBvNLhfY/edit?usp=sharing,5,5,Completed,2025-09-04T00:00:00.000Z,TRUE,Critical,8,Approved,7,5,Actively chose,Upbeat,5,Normal,8,8,9,9,8,9,9,TRUE,,TRUE,TRUE,,,
+Software Quality Assurance Plan,https://trello.com/c/NbxjyIwh/33-software-quality-assurance-plan,"Worked on
+
+1. Software Reviews
+2. Test
+3. Problem Reporting and Corrective Action
+4. Tools, Techniques and Methodologies
+5. Media Control","Administrative (yellow), Deliverable (purple), Planning/Design (orange)",shiwenng1,2025-09-17T04:23:00.000Z,1,https://docs.google.com/document/d/15oV0nTJE-pnQFO8dauZsDGSPhQHg8qRuTwjqBvNLhfY/edit?tab=t.0,5,5,Completed,2025-09-04T00:00:00.000Z,TRUE,Critical,5,Approved,7,4,Volunteered,Upbeat,3,Upbeat,7,9,10,8,8,10,10,TRUE,,,TRUE,TRUE,,
+Software Quality Assurance Plan,https://trello.com/c/Da7s4WMm/39-software-quality-assurance-plan,"Worked on
+
+1. Media Control
+2. Supplier Control
+3. Record Collection, Maintenance, and Retention
+4. Training
+5. Risk Management
+6. SQA Plan Change Procedure and History","Administrative (yellow), Planning/Design (orange)",weihsuenling,2025-09-17T14:23:00.000Z,0,,0,0,Completed,2025-09-04T00:00:00.000Z,TRUE,Critical,4,Approved,7,3,Volunteered,Great,3,Satisfied,9,9,10,9,9,10,10,TRUE,,,TRUE,TRUE,,
+Software Quality Assurance (SQA) Plan,https://trello.com/c/bvbrEvy4/41-software-quality-assurance-sqa-plan,"I prepared the **initial draft** of the SQA Plan.
+It includes a document change record, management structure, roles and responsibilities, document standards, review process, testing, problem reporting, and risk management","Deliverable (purple), Planning/Design (orange), Testing (red)",yashjain91,2025-09-16T15:13:00.000Z,0,,1,1,Completed,2025-09-04T00:00:00.000Z,TRUE,Medium,6,Approved,7,3,Actively chose,,3,,7,9,8,7,7.5,8,6.5,,,,,,,
+UI Design Planning,https://trello.com/c/RMamhykB/43-ui-design-planning,Come up with a design system and overall design of the pages in the web app,"Administrative (yellow), Front-End (green_light), Planning/Design (orange)",nkkumar,2025-09-17T15:21:00.000Z,2,"https://www.figma.com/design/jCcM3MC4fPfSZq4OFeDmOv/Design-System?node-id=2403-2843&t=xKR1hEzBqk3tDBeE-1, https://www.figma.com/design/jCcM3MC4fPfSZq4OFeDmOv/Design-System?node-id=4-6&t=WiXRo4861DgFfB7H-1",2,2,Completed,2025-09-04T00:00:00.000Z,TRUE,Critical,8,Approved,7,14,Actively chose,Positive,14,Normal,8,7,8,8,7,8,8,,,TRUE,,,,TRUE
+UI Design Planning,https://trello.com/c/p0oVMkte/34-ui-design-planning,"Come up with a design system and overall design of the pages in the web app
+
+
+Worked on:
+
+1. Generate Web App Logo
+2. UI Design
+3. Design System","Administrative (yellow), Front-End (green_light), Planning/Design (orange)",shiwenng1,2025-09-16T16:00:00.000Z,3,"https://www.figma.com/design/jCcM3MC4fPfSZq4OFeDmOv/Design-System?node-id=4-6&t=WiXRo4861DgFfB7H-1, https://www.figma.com/design/jCcM3MC4fPfSZq4OFeDmOv/Design-System?node-id=2403-2843&t=xKR1hEzBqk3tDBeE-1, https://trello.com/1/cards/68ba6a76aa26dfc2442d21b0/attachments/68c98455008f7e9dffd2b298/download/ba014c2c-edc2-474c-aeef-127ec5917fe0.png",3,3,Completed,2025-09-04T00:00:00.000Z,TRUE,Critical,8,Approved,8,14,Actively chose,Upbeat,14,Upbeat,7,7,8,8,8,8,8,,,,,TRUE,,TRUE
+UI Design & Planning,https://trello.com/c/UOIIFwNj/48-ui-design-planning,Come up with a design system and overall design of the pages in the web app,"Administrative (yellow), Front-End (green_light), Planning/Design (orange)",chermine2,2025-09-15T18:51:00.000Z,0,,0,0,Completed,2025-09-04T00:00:00.000Z,TRUE,Critical,8,Approved,9,3,Actively chose,,3,,7,7,8,8,8,8,8,,,TRUE,,TRUE,,
+System Requirements Specification (SRS),https://trello.com/c/h04fCq3w/50-system-requirements-specification-srs,"'- Reviewed and Amended Section 1 to 7 of SRS report.
+  - Modifying and elaborating on other 5 sections
+  - Expand on Section 5 and 6 to include more details
+  - Assisted in vetting other sections of SRS report","Deliverable (purple), Planning/Design (orange)",chermine2,2025-09-17T15:39:00.000Z,0,,0,0,Completed,2025-09-04T00:00:00.000Z,TRUE,High,6,Approved,8,3,Actively chose,,3,,8,9,7,7.5,8.5,7,7,TRUE,TRUE,,,,TRUE,
+System Requirements Specification (SRS),https://trello.com/c/Z0XyM9iM/42-system-requirements-specification-srs,"I prepared the **initial draft** of the SRS.
+It covers the problem statement, background, investigation methodology, system constraints, operational requirements, functional and process requirements, input/output requirements, hardware/software requirements, and deployment details.","Deliverable (purple), Planning/Design (orange)",yashjain91,2025-09-17T15:13:00.000Z,0,,1,1,Completed,2025-09-04T00:00:00.000Z,TRUE,Medium,6,Approved,9,4,Actively chose,,3,,6,8,6,8,7.5,9,9,,,,,,,
+System Requirements Specification (SRS),https://trello.com/c/PtsMVkUE/46-system-requirements-specification-srs,"'- Reviewed and Amended Section 8 to 13 of SRS report.
+  - Expanded Description of Section 10 on output requirements
+  - Corrected and added additional information to expand other 5 sections as per use case model
+  - Assisted in vetting other sections of SRS report.","Deliverable (purple), Planning/Design (orange)",raphaelliew,2025-09-17T15:59:00.000Z,0,,3,3,Completed,2025-09-04T00:00:00.000Z,TRUE,Critical,7,Approved,7,3,Actively chose,,2,,8,9,7,7,7.5,8,6,TRUE,TRUE,,,,,TRUE
+System requirement specification,https://trello.com/c/o18d4U2P/36-system-requirement-specification,Refined original draft to better align with what was discussed in meetings and in use-cases and provided some comments for further discussion,"Deliverable (purple), Planning/Design (orange)",lakshchordia,2025-09-17T15:30:00.000Z,1,https://docs.google.com/document/d/1wl5omc6q3l1VFtyJUUW0XpVLaLFk4eLic5b4pqyMwSk/edit?tab=t.0#heading=h.bk8peab8e76p,0,0,Completed,2025-09-04T00:00:00.000Z,TRUE,High,6,Approved,8,4,Actively chose,Excited,4,Normal,8,10,7,9,8,6,6,TRUE,,,,,TRUE,TRUE
+Test Cases,https://trello.com/c/IIkmXUae/44-test-cases,Designing test cases in accordance with best SWE practices to design test cases while at the project design phase,Testing (red),lakshchordia,2025-09-17T15:39:00.000Z,1,https://docs.google.com/document/d/1_MJ6vcrXeWNuaK-DTwN0gtHrbkXX1Cvx-Xk1kjtSQFM/edit?tab=t.h5quvvvddix5,8,8,Completed,2025-09-16T00:00:00.000Z,TRUE,Low,6,In review,6,1,Volunteered,Optimistic,3,Dull,7,5,7,8,6,8,9,,,TRUE,,,,
+TEMPLATE (pwease do not edit),https://trello.com/c/vI9Xe0Fg/19-template-pwease-do-not-edit,,,,,0,,0,0,Template and links,,FALSE,,6,,,3,Actively chose,,3,,,,,,,,,,,,,,,
+Process Audit Sheet,https://trello.com/c/l2n3oQX3/24-process-audit-sheet,,,,,1,https://entuedu-my.sharepoint.com/:x:/r/personal/laksh001_e_ntu_edu_sg/_layouts/15/Doc.aspx?sourcedoc=%7BC4511B77-D533-4569-A902-9F8747CAF306%7D&file=SC3040%20Backlog.xlsx&fromShare=true&action=default&mobileredirect=true,0,0,Template and links,,FALSE,,,,,,,,,,,,,,,,,,,,,,,
+GitHub,https://trello.com/c/UAfmAjNX/30-github,,,,,1,https://github.com/softwarelab3/3040-TEL1-CC,0,0,Template and links,,FALSE,,,,,,,,,,,,,,,,,,,,,,,
+Submission Google Drive,https://trello.com/c/Uf62Eq80/25-submission-google-drive,,,,,1,https://drive.google.com/drive/folders/1tGWY_JTNemeV3VHes5JDjfgHMHZCtQub,0,0,Template and links,,FALSE,,,,,,,,,,,,,,,,,,,,,,,
+Timeline (to be added),https://trello.com/c/ad5XMFMv/31-timeline-to-be-added,,,,,0,,0,0,Template and links,,FALSE,,,,,,,,,,,,,,,,,,,,,,,
+Contact Info (TA and lab),https://trello.com/c/E0MVHUnV/28-contact-info-ta-and-lab,"Lab Technicion: [THGOH@ntu.edu.sg](mailto:THGOH@ntu.edu.sg ""‌"")
+
+TA: [ANTANAS001@e.ntu.edu.sg](mailto:ANTANAS001@e.ntu.edu.sg ""‌"")",,,,0,,0,0,Template and links,,FALSE,,,,,,,,,,,,,,,,,,,,,,,
+Sync Google Doc,https://trello.com/c/sIChIW5j/26-sync-google-doc,,,,,1,https://docs.google.com/document/d/1_1FXYtciMRDIZFO0NocW2gtplbSlGWupbVIR16TzUvg/edit?tab=t.0,0,0,Template and links,,FALSE,,,,,,,,,,,,,,,,,,,,,,,
+Team information,https://trello.com/c/wScH02qY/29-team-information,,,,,1,https://docs.google.com/document/d/1_1FXYtciMRDIZFO0NocW2gtplbSlGWupbVIR16TzUvg/edit?tab=t.as90p0bj2or8,0,0,Template and links,,FALSE,,,,,,,,,,,,,,,,,,,,,,,

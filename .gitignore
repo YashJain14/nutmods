@@ -1,0 +1,5 @@
+*.sh
+code/.env.production
+code/.env.local
+code/.env.local
+code/.env.production
